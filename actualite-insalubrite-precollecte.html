@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Action contre l'insalubrité publique</title>
+<meta name="description" content="L'ONG-ASI mène une action d'assainissement à Libreville : entretien des accotements, curage des caniveaux puis précollecte des ordures ménagères et assimilées.">
+</head>
+<body>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: bandeau drapeau, retour au site, photo de une, colonne d'article étroite, médias en grille sous chaque temps de l'action. */
+:root{
+  --bg:#f7f6f2; --surface:#ffffff; --fg:#1b2233; --muted:#5a6275;
+  --navy:#14284b; --gold:#b98a1f; --red:#a6281f; --line:#dedbd1;
+  --gabon-g:#1f8a4c; --gabon-y:#f2c230; --gabon-b:#2a5fa8;
+  --font-display:"Space Grotesk","Segoe UI",Arial,sans-serif;
+  --font-body:"Inter","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1524; --surface:#171f33; --fg:#e8eaf1; --muted:#a2a9bb;
+  --navy:#9db8ee; --gold:#e0b44a; --red:#ee8a80; --line:#2b3550; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1524; --surface:#171f33; --fg:#e8eaf1; --muted:#a2a9bb;
+  --navy:#9db8ee; --gold:#e0b44a; --red:#ee8a80; --line:#2b3550; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:1.0625rem;line-height:1.7;margin:0}
+.flag{display:flex;height:6px}.flag i{flex:1}.flag i:nth-child(1){background:var(--gabon-g)}.flag i:nth-child(2){background:var(--gabon-y)}.flag i:nth-child(3){background:var(--gabon-b)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1rem;font-size:.9rem}
+.top a{color:var(--navy);text-decoration:none;font-weight:600}
+.top a:hover,.top a:focus-visible{text-decoration:underline}
+.brand{font-family:var(--font-display);font-weight:700;letter-spacing:.04em;color:var(--navy)}
+a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header.head{padding-block:1.5rem 1.25rem}
+.kicker{font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--red);margin:0 0 .75rem}
+h1{font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.12;margin:0 0 1rem;max-width:22ch;text-wrap:balance}
+.lead{font-size:1.2rem;line-height:1.6;color:var(--fg);max-width:62ch;margin:0 0 1rem}
+.meta{color:var(--muted);font-size:.9rem;margin:0}
+.hero{margin:1rem 0 .5rem}
+.hero img,figure img{display:block;width:100%;height:auto;border-radius:4px}
+figcaption{font-size:.88rem;color:var(--muted);line-height:1.5;padding-top:.5rem}
+article{padding-block:1.5rem 3rem}
+section{margin-top:2.75rem}
+h2{font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:1.6rem;line-height:1.2;margin:0 0 1rem;text-wrap:balance;max-width:30ch}
+h2 span{display:block;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem}
+.txt{max-width:66ch}
+.txt p{margin:0 0 1.1rem;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:1.5rem;max-width:720px}
+.pair figure,.vid figure{margin:0;min-width:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:2rem;align-items:start;margin-top:1.5rem}
+.split .photo{max-width:360px}
+video{display:block;width:100%;height:auto;background:#000;border-radius:4px;aspect-ratio:9/16}
+.callout{margin-top:3rem;padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:4px;max-width:66ch}
+.callout h2{font-size:1.3rem;margin-bottom:.75rem}
+.callout ul{margin:0 0 1rem;padding-left:1.2rem}
+.callout li{margin-bottom:.35rem}
+.contact{font-weight:600;word-break:break-word}
+.contact a{color:var(--navy)}
+footer{border-top:1px solid var(--line);padding-block:1.5rem 2.5rem;color:var(--muted);font-size:.9rem}
+footer a{color:var(--navy);font-weight:600}
+@media (max-width:720px){
+  .split{grid-template-columns:1fr}
+  .split .photo,.split .vid{max-width:320px}
+  .pair{grid-template-columns:1fr 1fr;gap:.75rem}
+  .txt p{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap">
+  <nav class="top" aria-label="Navigation">
+    <span class="brand">ONG-ASI</span>
+    <a href="index.html#actualites">&larr; Retour au site</a>
+  </nav>
+
+  <header class="head">
+    <p class="kicker">Assainissement &middot; Libreville</p>
+    <h1>Lutte contre l'insalubrité publique : accotements, caniveaux et précollecte</h1>
+    <p class="lead">L'ONG-ASI a mené une action d'assainissement en deux temps : l'entretien des accotements et le curage des caniveaux, puis la précollecte des ordures ménagères et assimilées.</p>
+    <p class="meta">Publié le 9 décembre 2026 &middot; Action Sociale Internationale (ONG-ASI), Libreville, Gabon</p>
+  </header>
+
+  <figure class="hero">
+    <img src="assets/actualite-precollecte/equipe-precollecte.jpg" width="1440" height="810" alt="Agents de l'ONG-ASI en gilets jaunes et orange autour de bacs bleus et d'une brouette, au bord d'une rue de Libreville">
+    <figcaption>Les équipes de l'ONG-ASI avec les bacs bleus de l'organisation et la brouette, avant le départ de la tournée.</figcaption>
+  </figure>
+
+  <article>
+    <section>
+      <h2><span>Le cadre de l'action</span>Un lancement officiel le 25 novembre 2026</h2>
+      <div class="txt">
+        <p>Les activités ont été lancées le 25 novembre 2026 par le deuxième adjoint au maire du 3e arrondissement de Libreville, Boris NDONG MBA, dans le cadre de la politique nationale de suppression progressive des bacs à ordures. L'ONG-ASI y intervient avec ses agents de précollecte, de curage et d'entretien des accotements. Elle assure la précollecte avec ses propres bacs, que ses agents déplacent à la main pendant les tournées.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>Premier temps</span>Accotements dégagés, caniveaux curés</h2>
+      <div class="txt">
+        <p>Les agents de l'ONG-ASI ont balayé les accotements et les abords de la chaussée, puis ouvert et curé les caniveaux. Les boues, les plastiques et les débris qui s'y accumulent bloquent l'écoulement de l'eau. Dès les premières pluies, cela donne des rues inondées et de l'eau stagnante.</p>
+        <p>Le travail se fait à la main : balais, râteaux, brouettes. Chaque brouettée retirée du caniveau est une brouettée qui n'ira pas boucher la rue d'à côté.</p>
+      </div>
+      <div class="pair">
+        <figure>
+          <img src="assets/actualite-precollecte/balayage-chaussee.jpg" width="900" height="1600" loading="lazy" alt="Un agent de l'ONG-ASI en gilet orange balaie le bord de la chaussée">
+          <figcaption>Balayage du bord de la chaussée.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/actualite-precollecte/brouette-asi-ong.jpg" width="900" height="1600" loading="lazy" alt="Deux agentes de l'ONG-ASI poussent une brouette marquée ASI-ONG chargée de balais et de râteaux">
+          <figcaption>Brouette aux couleurs de l'ONG-ASI, chargée de balais et de râteaux.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>Second temps</span>La précollecte des ordures ménagères et assimilées</h2>
+      <div class="split">
+        <div class="txt">
+          <p>Une fois les abords dégagés, la précollecte prend le relais. Les agents rassemblent les ordures ménagères et assimilées dans les bacs bleus appartenant à l'ONG-ASI, les acheminent à pied jusqu'au point de chargement et les vident dans le camion de collecte.</p>
+          <p>L'opération se poursuit jusque dans la nuit. La vidéo montre les agents en gilet orange faire rouler les bacs vers le camion et les vider, de nuit, au bord de la route.</p>
+          <p>Ce passage régulier évite que les déchets s'entassent le long des rues et finissent, à la prochaine averse, dans les caniveaux que l'on vient de curer.</p>
+        </div>
+        <figure class="vid">
+          <video controls playsinline preload="metadata" poster="assets/actualite-precollecte/precollecte-nocturne-poster.jpg" aria-label="Précollecte nocturne des ordures ménagères par les agents de l'ONG-ASI">
+            <source src="assets/actualite-precollecte/precollecte-nocturne.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+          <figcaption>Précollecte de nuit : les bacs sont vidés dans le camion de collecte.</figcaption>
+        </figure>
+      </div>
+
+      <!-- TÉMOIGNAGE (désactivé) : à activer seulement après validation du contenu et accord écrit de la personne.
+      <figure class="vid" style="max-width:320px;margin-top:2rem">
+        <video controls playsinline preload="metadata" aria-label="Témoignage d'une habitante">
+          <source src="assets/actualite-precollecte/temoignage-habitante.mp4" type="video/mp4">
+        </video>
+        <figcaption>Témoignage d'une habitante.</figcaption>
+      </figure>
+      -->
+    </section>
+
+    <section>
+      <h2><span>Pourquoi c'est important</span>Moins d'eau stagnante, moins de déchets dans la rue</h2>
+      <div class="txt">
+        <p>Un caniveau dégagé évacue mieux l'eau de pluie. Des ordures retirées régulièrement limitent les dépôts sauvages, les mauvaises odeurs et les eaux stagnantes où se développent les moustiques. Pour les quartiers urbains densément peuplés, c'est un enjeu de salubrité et de santé au quotidien, un domaine où l'ONG-ASI travaille depuis sa création, de l'assainissement à la lutte contre le paludisme.</p>
+        <p>Cette activité est aussi un employeur : depuis le lancement des activités le 25 novembre 2026, l'ONG-ASI a créé <strong>45 emplois directs</strong> dans la précollecte, le curage et l'entretien des accotements.</p>
+      </div>
+    </section>
+
+    <aside class="callout" aria-labelledby="agir">
+      <h2 id="agir">La rue n'est pas une poubelle</h2>
+      <p>Le travail des agents ne suffit pas sans les gestes de chacun :</p>
+      <ul>
+        <li>ne jamais déposer ses ordures au sol ni dans les caniveaux ;</li>
+        <li>respecter les points et les horaires de passage des équipes ;</li>
+        <li>souscrire au service de précollecte, dont les redevances financent les salaires des agents.</li>
+      </ul>
+      <p class="contact">Renseignements : <a href="mailto:asi_org@yahoo.fr">asi_org@yahoo.fr</a> &middot; WhatsApp <a href="https://wa.me/24177311257">+241 07 73 11 257</a></p>
+    </aside>
+  </article>
+</div>
+
+<footer>
+  <div class="wrap">
+    Action Sociale Internationale (ONG-ASI), Libreville, Gabon &middot; <a href="index.html">Retour à l'accueil du site</a>
+  </div>
+</footer>
+
+</body>
+</html>
